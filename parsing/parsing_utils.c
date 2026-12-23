@@ -6,51 +6,41 @@
 /*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 18:46:43 by oazougga          #+#    #+#             */
-/*   Updated: 2026/12/23 18:47:32 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/23 18:58:34 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <push_swap.h>
 
-static int	count_case(long n)
+/*------ atoi-----------*/
+int	ft_atoi(const char *nptr)
 {
-	int	cpt;
+	int	i;
+	int	signe;
+	int	rest;
 
-	cpt = 0;
-	if (n <= 0)
-		cpt++;
-	while (n != 0)
+	i = 0;
+	signe = 1;
+	rest = 0;
+	while (nptr[i] == ' ' || (nptr[i] >= 9 && nptr[i] <= 13))
 	{
-		n = n / 10;
-		cpt++;
+		i++;
 	}
-	return (cpt);
+	if (nptr[i] == '-' || nptr[i] == '+')
+	{
+		if (nptr[i] == '-')
+		{
+			signe = signe * -1;
+		}
+		i++;
+	}
+	while (nptr[i] >= '0' && nptr[i] <= '9')
+	{
+		rest = nptr[i] - '0' + rest * 10;
+		i++;
+	}
+	return (rest * signe);
 }
 
-char	*ft_itoa(int n)
-{
-	long	nt;
-	int		nb_cases;
-	int		i;
-	char	*str;
+/**/
 
-	nt = n;
-	nb_cases = count_case(nt);
-	str = malloc(sizeof(char) * (nb_cases + 1));
-	if (!str)
-		return (NULL);
-	str[nb_cases] = '\0';
-	if (nt < 0)
-		nt = -nt;
-	i = nb_cases - 1;
-	while (nt > 0)
-	{
-		str[i] = (nt % 10) + '0';
-		nt = nt / 10;
-		i--;
-	}
-	if (n == 0)
-		str[0] = '0';
-	else if (n < 0)
-		str[0] = '-';
-	return (str);
-}
