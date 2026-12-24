@@ -6,13 +6,13 @@
 /*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 18:46:43 by oazougga          #+#    #+#             */
-/*   Updated: 2026/12/23 18:58:34 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/24 16:54:59 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <push_swap.h>
 
-/*------ atoi-----------*/
+/*------ft_atoi-----------*/
 int	ft_atoi(const char *nptr)
 {
 	int	i;
@@ -42,5 +42,35 @@ int	ft_atoi(const char *nptr)
 	return (rest * signe);
 }
 
-/**/
+/*-----------ft_strncmp----------*/
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
+{
+	size_t	i;
 
+	i = 0;
+	if (n == 0)
+		return (0);
+	while (i < n && (s1[i] != '\0' || s2[i] != '\0'))
+	{
+		if ((unsigned char)s1[i] != (unsigned char)s2[i])
+		{
+			return ((unsigned char)s1[i] - (unsigned char)s2[i]);
+		}
+		i++;
+	}
+	return (0);
+}
+
+/*-------------ft_strlen-----------------*/
+
+size_t	ft_strlen(const char *str)
+{
+	size_t	i;
+
+	i = 0;
+	while (str[i])
+	{
+		i++;
+	}
+	return (i);
+}

@@ -6,7 +6,7 @@
 /*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 15:13:21 by oazougga          #+#    #+#             */
-/*   Updated: 2026/12/24 15:40:55 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/24 16:56:48 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,9 @@ typedef struct s_stack
 	int size;
 }	t_stack;
 
-
+int	ft_atoi(const char *nptr);
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
+size_t	ft_strlen(const char *str);
 
 
 #endif
