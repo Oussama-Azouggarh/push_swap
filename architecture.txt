@@ -1,0 +1,17 @@
+ push_swap/
+├── Makefile
+├── push_swap.h
+├── main.c
+├── parsing/
+│   └── parsing.c
+├── operations/////////////////Done
+│   ├── swap.c/////////////////Done
+│   ├── push.c/////////////////Done
+│   ├── rotate.c///////////////Done
+│   └── reverse_rotate.c///////Done
+├── algorithms/
+│   ├── simple.c
+│   ├── medium.c
+│   ├── complex.c
+│   └── adaptive.c
+└── utils/
