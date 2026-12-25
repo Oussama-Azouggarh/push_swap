@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/24 05:45:20 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/25 07:54:38 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,16 +17,29 @@ int main(int argc, char **argv)
     printf("argc => %d\n", argc);
     printf("argv => %s\n\n", argv[1]);
     
-    if (argc == 1)
-        return 0;
-    char **arrs = split_args(argv[1], ' ');
 
-    int i = 0;
-    while (arrs[i])
+    t_stack *a = malloc(sizeof(t_stack));
+    if (!a)
+        return (0);
+
+    a->size = 0;
+    a->top = NULL;
+        
+    printf("Before parsing\n");
+
+    if (parse_args(a, argc, argv) == OFF)
     {
-        printf("arr %d => %s\n", i , arrs[i]);
-        i++;
+        printf("Parsing failed\n");
+        free_stack(a);
+        return (0);
     }
+
+    printf("After parsing\n");
+
+    print(a);
+    printf("\n\nstack size => %d\n", a->size);
+
+    free_stack(a);
 }
 
 

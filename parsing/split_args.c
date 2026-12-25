@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   split_args.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 23:56:40 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/24 06:09:05 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/25 07:15:47 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,6 +74,8 @@ char    **split_args(char const *s, char c)
     if (!s)
         return (NULL);
     i = count_words(s, c);
+    if (i == 0)
+        return (NULL);
     splited = malloc(sizeof(char *) * ( i + 1));
     if (!splited)
         return (NULL);

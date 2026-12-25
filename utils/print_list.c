@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   print_list.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:57:09 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/23 20:20:38 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/25 07:17:36 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,17 @@
 
 void print(t_stack *s)
 {
+    int     i = 0;////delete
     t_node *copy;
     t_node *stop;
     stop = (s->top);
-    printf("%d\n",(s->top)->value);
+    printf("value of node %d : %d\n",i,(s->top)->value);
+    i++;
     copy = (s->top)->next;
     while (copy != stop)
     {
-        printf("%d\n",copy->value);
+        printf("value of node %d : %d\n", i, copy->value);
         copy = copy->next;
+        i++;
     }
 }

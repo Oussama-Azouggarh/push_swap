@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:44:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/24 06:52:51 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/25 07:46:11 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,11 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <stdio.h>
+
+
+///// macro
+#define ON 1
+#define OFF 0
 
 //node
 typedef struct s_node
@@ -65,16 +70,20 @@ void    rrr(t_stack *a, t_stack *b);
 
 /////////////////////////////Parsing//////////////////////////////////////
 
+
+int     check_duplicate(t_stack *a, int value);
 int    convert_number(char *str, int *result);
-char    **split_args(char const *s, char c);
 int     check_syntax(char *s);
+int     parse_args(t_stack *a, int argc, char **argv);
+char    **split_args(char const *s, char c);
 
 //////////////////////////////////////////////////////////////////////////
 
 //////////////////////////////UTILS///////////////////////////////////////
+void free_stack(t_stack *s);
 void    lst_add_back(t_stack *s, t_node *new_node);
 void    lst_add_front(t_stack *s, t_node *new_node);
-t_node *lst_remove_front(t_stack *s);
-void    lstnew(int value);
+t_node      *lst_remove_front(t_stack *s);
+t_node      *lstnew(int value);
 ///////////////////////////////////////////////////////////////////////////
 #endif

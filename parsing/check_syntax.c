@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   check_syntax.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 06:14:36 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/24 06:51:36 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/25 03:34:01 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int     check_syntax(char *s)
 {
     if (!s || !(*s))
-        return (0);
+        return (OFF);
     if ((*s == '+' || *s == '-'))
         s++;
     if (*s)
@@ -26,7 +26,7 @@ int     check_syntax(char *s)
                 return (0);
             s++;
         }
-        return (1);
+        return (ON);
     }
-    return (0);
+    return (OFF);
 }
