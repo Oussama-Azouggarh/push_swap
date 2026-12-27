@@ -12,7 +12,7 @@
 
 #include "../push_swap.h"
 
-void print(t_stack *s)
+void print_stack(t_stack *s)
 {
     int     i = 0;////delete
     t_node *copy;

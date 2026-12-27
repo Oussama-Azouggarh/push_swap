@@ -40,7 +40,7 @@ typedef struct s_stack
 
 
 //DELETE after finish
-void print(t_stack *s);
+void print_stack(t_stack *s);
 
 
 ////////////////////////////OPERATIONS///////////////////////////////////////
@@ -85,5 +85,16 @@ void    lst_add_back(t_stack *s, t_node *new_node);
 void    lst_add_front(t_stack *s, t_node *new_node);
 t_node      *lst_remove_front(t_stack *s);
 t_node      *lstnew(int value);
+int get_min_value(t_stack *a);
 ///////////////////////////////////////////////////////////////////////////
+
+////////////////////////////ALGORITHMS///////////////////////////////////////
+void selection_sort(t_stack *a , t_stack *b);
+
+
+///////////////////////////////////////////////////////////////////////////
+
+
+
+
 #endif

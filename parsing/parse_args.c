@@ -70,7 +70,7 @@ static  int process_multi_nb(t_stack *a, char *multi_nb)
 int     parse_args(t_stack *a, int argc, char **argv)
 {
     int     i;
-    int     j;
+//    int     j;
     
     a->size = 0;
     i = 1;

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/25 07:54:38 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/27 17:19:37 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 int main(int argc, char **argv)
 {
     printf("argc => %d\n", argc);
-    printf("argv => %s\n\n", argv[1]);
+    printf("argv => %s\n\n", argv[1]);/////why? false no ??
     
 
     t_stack *a = malloc(sizeof(t_stack));
@@ -35,11 +35,23 @@ int main(int argc, char **argv)
     }
 
     printf("After parsing\n");
+	print_stack(a);
+	printf("\n\nstack size => %d\n", a->size);
 
-    print(a);
+////test simple sort ////////////	
+    printf("After Sorting\n");
+	t_stack *b = malloc(sizeof(t_stack));
+    if (!b)
+        return (0);
+
+    b->size = 0;
+    b->top = NULL;
+	selection_sort(a,b);
+    print_stack(a);
     printf("\n\nstack size => %d\n", a->size);
 
     free_stack(a);
+	free_stack(b);
 }
 
 

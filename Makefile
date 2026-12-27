@@ -1,9 +1,52 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
+#    Updated: 2026/12/27 17:09:00 by oazougga         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+NAME = push_swap.a
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
 
-SRC = main.c operations/push.c operations/rotate.c operations/reverse_rotate.c operations/swap.c \
-	utils/free_stack.c utils/lst_add_back.c utils/lst_add_front.c utils/lst_new.c utils/lst_remove_front.c utils/print_list.c\
-	parsing/split_args.c parsing/parse_args.c parsing/check_syntax.c parsing/check_overflow.c parsing/check_duplicate.c
+SRC = main.c \
+	operations/push.c \
+	operations/rotate.c \
+	operations/reverse_rotate.c \
+	operations/swap.c \
+	utils/free_stack.c \
+	utils/get_min_value.c \
+	utils/lst_add_back.c \
+	utils/lst_add_front.c \
+	utils/lst_new.c \
+	utils/lst_remove_front.c \
+	utils/print_list.c \
+	parsing/split_args.c \
+	parsing/parse_args.c \
+	parsing/check_syntax.c \
+	parsing/check_overflow.c \
+	parsing/check_duplicate.c \
+	algorithms/simple.c
 
-all:
-	$(CC) $(SRC)
+
+OBJ = $(SRC:.c=.o)
+
+all: $(NAME)
+
+$(NAME): $(OBJ)
+	ar rcs $(NAME) $(OBJ)
+
+clean:
+	rm -f $(OBJ)
+
+fclean: clean
+	rm -f $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
