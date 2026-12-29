@@ -16,12 +16,14 @@ int get_min_value(t_stack *a)
 {
 	int min;
 	t_node *current;
+	t_node *stop;
 
 	if (!a || !a->top)
 		return (0);
-	current = a->top;
-	min = current->value;
-	while ( current)
+	current = (a->top)->next;
+	min = (a->top)->value;
+	stop = a->top;
+	while ( current != stop)
 	{
 		if (min > current->value)
 			min = current->value;

@@ -6,7 +6,7 @@
 /*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/27 17:19:37 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/29 22:02:18 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 int main(int argc, char **argv)
 {
     printf("argc => %d\n", argc);
-    printf("argv => %s\n\n", argv[1]);/////why? false no ??
     
 
     t_stack *a = malloc(sizeof(t_stack));

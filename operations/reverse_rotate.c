@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 22:35:18 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/23 22:41:16 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/29 22:13:15 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void    ft_reverse_rotate(t_stack *s)
 {
-    if (!s || !(s->top) || s->size == 1)
+    if (!s || !(s->top) || s->size < 2)
         return ;
     (s->top) = (s->top)->prev;
 }

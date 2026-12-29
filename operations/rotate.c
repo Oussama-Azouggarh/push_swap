@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   rotate.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 21:46:03 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/23 22:54:51 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/29 22:00:49 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void    ft_rotate(t_stack *s)
 {
-    if (!s || !(s->top))
+    if(!s || !(s->top) || s->size < 2)
         return;
     (s->top) = (s->top)->next;
 }
