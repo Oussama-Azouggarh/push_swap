@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 06:42:56 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/23 22:56:53 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/28 00:23:56 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,11 +26,15 @@ void    ft_push(t_stack *src, t_stack *dest)
 
 void    pa(t_stack *a, t_stack *b)
 {
+	if (!a || !b || !b->top)
+		return;	
     ft_push(b, a);
     write(1, "pa\n", 3);
 }
 void    pb(t_stack *a, t_stack *b)
 {
+	if (!b || !a || !a->top)
+		return;	
     ft_push(a, b);
     write(1, "pb\n", 3);
 }

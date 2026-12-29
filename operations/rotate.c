@@ -21,18 +21,24 @@ void    ft_rotate(t_stack *s)
 
 void    ra(t_stack *a)
 {
+	if (!a || !(a->top) || a->size == 1)
+        return;
     ft_rotate(a);
     write(1, "ra\n", 3);
 }
 
 void    rb(t_stack *b)
 {
+    if (!b || !(b->top) || b->size == 1)
+        return;
     ft_rotate(b);
     write(1, "rb\n", 3);
 }
 
 void    rr(t_stack *a, t_stack *b)
 {
+    if ((!b || !(b->top) || b->size == 1 ) && (!a || !(a->top) || a->size == 1))
+        return;
     ft_rotate(a);
     ft_rotate(b);
     write(1, "rr\n", 3);

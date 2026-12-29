@@ -16,7 +16,7 @@ void selection_sort(t_stack *a , t_stack *b)
 {
 	int min;
 	
-	while ((a->size) > 1)
+	while ((a->size) > 2)
 	{
 		min = get_min_value(a);
 		while (a->top->value != min)
@@ -27,6 +27,10 @@ void selection_sort(t_stack *a , t_stack *b)
 				rra(a);
 		}
 		pb(a,b);
+	}
+	if (((a->top)->value) > ((a->top->next)->value))
+	{
+		sa(a);
 	}
 	while (b->size > 0)
 	{

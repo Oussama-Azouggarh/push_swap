@@ -14,25 +14,31 @@
 
 void    ft_reverse_rotate(t_stack *s)
 {
-    if (!s || !(s->top))
+    if (!s || !(s->top) || s->size == 1)
         return ;
     (s->top) = (s->top)->prev;
 }
 
 void    rra(t_stack *a)
 {
+    if (!a || !(a->top) || a->size == 1)
+        return ;
     ft_reverse_rotate(a);
     write(1, "rra\n", 4);
 }
 
 void    rrb(t_stack *b)
 {
+    if (!b || !(b->top) || b->size == 1)
+        return ;
     ft_reverse_rotate(b);
     write(1, "rrb\n", 4);
 }
 
 void    rrr(t_stack *a, t_stack *b)
 {
+    if ((!b || !(b->top) || b->size == 1 ) && (!a || !(a->top) || a->size == 1))
+        return ;
     ft_reverse_rotate(a);
     ft_reverse_rotate(b);
     write(1, "rrr\n", 4);
