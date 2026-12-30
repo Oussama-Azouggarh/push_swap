@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.42.fr>          +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:44:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/25 07:46:11 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 17:00:05 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -86,14 +86,20 @@ void    lst_add_front(t_stack *s, t_node *new_node);
 t_node      *lst_remove_front(t_stack *s);
 t_node      *lstnew(int value);
 int get_min_value(t_stack *a);
+t_stack    *new_stack(int a);
 ///////////////////////////////////////////////////////////////////////////
 
 ////////////////////////////ALGORITHMS///////////////////////////////////////
-void selection_sort(t_stack *a , t_stack *b);
+void selection_sort(t_stack *a);
 
 
 ///////////////////////////////////////////////////////////////////////////
 
+////////////////////////////analysis///////////////////////////////////////
+
+double  desorder(t_stack *stack);
+
+///////////////////////////////////////////////////////////////////////////
 
 
 

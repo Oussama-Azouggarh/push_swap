@@ -12,10 +12,12 @@
 
 #include "../push_swap.h"
 
-void selection_sort(t_stack *a , t_stack *b)
+void selection_sort(t_stack *a)
 {
 	int min;
+	t_stack *b;
 	
+	b = new_stack(0);
 	while ((a->size) > 2)
 	{
 		min = get_min_value(a);
@@ -29,11 +31,8 @@ void selection_sort(t_stack *a , t_stack *b)
 		pb(a,b);
 	}
 	if (((a->top)->value) > ((a->top->next)->value))
-	{
 		sa(a);
-	}
 	while (b->size > 0)
-	{
 		pa(a,b);
-	}
+	free_stack(b);
 }

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/29 22:02:18 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/30 16:59:58 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +17,10 @@ int main(int argc, char **argv)
     printf("argc => %d\n", argc);
     
 
-    t_stack *a = malloc(sizeof(t_stack));
-    if (!a)
-        return (0);
-
-    a->size = 0;
-    a->top = NULL;
+    t_stack *a = new_stack(0);
+    printf("size => %d\n", a->size);
+    printf("top => %p\n", a->top);
+    
         
     printf("Before parsing\n");
 
@@ -36,21 +34,19 @@ int main(int argc, char **argv)
     printf("After parsing\n");
 	print_stack(a);
 	printf("\n\nstack size => %d\n", a->size);
+    /////////Desorder/////////////
+    printf("desorder => %f\n", desorder(a));
 
 ////test simple sort ////////////	
     printf("After Sorting\n");
-	t_stack *b = malloc(sizeof(t_stack));
-    if (!b)
-        return (0);
 
-    b->size = 0;
-    b->top = NULL;
-	selection_sort(a,b);
+
+
+	selection_sort(a);
     print_stack(a);
     printf("\n\nstack size => %d\n", a->size);
 
     free_stack(a);
-	free_stack(b);
 }
 
 
