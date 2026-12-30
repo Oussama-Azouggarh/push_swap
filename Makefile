@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+         #
+#    By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
-#    Updated: 2026/12/27 17:09:00 by oazougga         ###   ########.fr        #
+#    Updated: 2026/12/30 17:02:43 by nbiallac         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -26,6 +26,8 @@ SRC = main.c \
 	utils/lst_new.c \
 	utils/lst_remove_front.c \
 	utils/print_list.c \
+	utils/new_stack.c \
+	Analysis/desorder.c \
 	parsing/split_args.c \
 	parsing/parse_args.c \
 	parsing/check_syntax.c \
