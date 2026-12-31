@@ -34,8 +34,6 @@ void selection_sort(t_stack *a)
 			break ;
 		pb(a,b);
 	}
-	if (((a->top)->value) > ((a->top->next)->value))
-		sa(a);
 	while (b->size > 0)
 		pa(a,b);
 	free_stack(b);

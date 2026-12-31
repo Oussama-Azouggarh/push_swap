@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/24 06:14:36 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 15:42:17 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 19:11:13 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ int     check_syntax(char *s)
         while (*s)
         {
             if (*s > '9' || *s < '0')
-                return (0);
+                return (OFF);
             s++;
         }
         return (ON);

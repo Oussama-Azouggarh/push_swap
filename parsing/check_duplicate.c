@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 03:28:30 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 15:44:46 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 19:12:08 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,6 +30,3 @@ int     check_duplicate(t_stack *a, int value)
     }
     return (ON);
 }
-//ON means valid
-//OFF means invalid 
-//they are a macros check the header for more understanding

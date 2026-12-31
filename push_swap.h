@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:44:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 18:23:29 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 18:29:07 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,12 @@
 ///// macro
 #define ON 1
 #define OFF 0
+#define NOT_VALID -1
+#define ADAPTIVE 0
+#define SIMPLE 1
+#define MEDIUM 2
+#define COMPLEX 3
+#define BENCH 4
 
 //node
 typedef struct s_node
@@ -38,8 +44,12 @@ typedef struct s_stack
     t_node          *top;
     int             size;
 }t_stack;
-
-
+////for benchmark
+typedef struct s_config
+{
+    int strategy;
+    int bench;
+} t_config;
 //DELETE after finish
 void print_stack(t_stack *s);
 
@@ -75,8 +85,9 @@ void    rrr(t_stack *a, t_stack *b);
 int     check_duplicate(t_stack *a, int value);
 int    convert_number(char *str, int *result);
 int     check_syntax(char *s);
-int     parse_args(t_stack *a, int argc, char **argv);
+int     parse_args(t_stack *a, int argc, char **argv, t_config *config);
 char    **split_args(char const *s, char c);
+int     check_flag(char *flag);
 
 //////////////////////////////////////////////////////////////////////////
 
@@ -88,6 +99,8 @@ t_node      *lst_remove_front(t_stack *s);
 t_node      *lstnew(int value);
 int get_min_value(t_stack *a);
 t_stack    *new_stack(int a);
+size_t	ft_strlen(const char *str);
+int	ft_strncmp(const char *s1, const char *s2, size_t n);
 ///////////////////////////////////////////////////////////////////////////
 
 ////////////////////////////ALGORITHMS///////////////////////////////////////

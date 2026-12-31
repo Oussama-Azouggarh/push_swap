@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 18:01:39 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 19:11:48 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 13:25:21 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ int is_sort(t_stack *s)
     t_node  *compare;
     int     i;
     
-    if (!s || !s->top || s->size == 0)
+    if (!s || !s->top || s->size <= 0)
         return (OFF);
     current = s->top;
     compare = current->next;

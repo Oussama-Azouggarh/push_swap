@@ -6,7 +6,7 @@
 #    By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
-#    Updated: 2026/12/30 18:23:55 by nbiallac         ###   ########.fr        #
+#    Updated: 2026/12/31 18:29:37 by nbiallac         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -20,6 +20,8 @@ SRC = main.c \
 	operations/reverse_rotate.c \
 	operations/swap.c \
 	utils/free_stack.c \
+	utils/ft_strlen.c \
+	utils/ft_strncmp.c \
 	utils/get_min_value.c \
 	utils/lst_add_back.c \
 	utils/lst_add_front.c \
@@ -31,6 +33,7 @@ SRC = main.c \
 	Analysis/is_sorted.c \
 	parsing/split_args.c \
 	parsing/parse_args.c \
+	parsing/check_flags.c \
 	parsing/check_syntax.c \
 	parsing/check_overflow.c \
 	parsing/check_duplicate.c \
