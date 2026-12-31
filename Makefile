@@ -6,7 +6,7 @@
 #    By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
-#    Updated: 2026/12/31 07:12:59 by oazougga         ###   ########.fr        #
+#    Updated: 2026/12/31 10:03:01 by oazougga         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -35,6 +35,7 @@ SRC = main.c \
 	parsing/check_syntax.c \
 	parsing/check_overflow.c \
 	parsing/check_duplicate.c \
+	parsing/parsing_utils.c \
 	algorithms/simple.c
 
 
