@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+         #
+#    By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
-#    Updated: 2026/12/30 17:02:43 by nbiallac         ###   ########.fr        #
+#    Updated: 2026/12/31 07:12:59 by oazougga         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -21,13 +21,15 @@ SRC = main.c \
 	operations/swap.c \
 	utils/free_stack.c \
 	utils/get_min_value.c \
+	utils/get_max_value.c \
 	utils/lst_add_back.c \
 	utils/lst_add_front.c \
 	utils/lst_new.c \
 	utils/lst_remove_front.c \
-	utils/print_list.c \
+	utils/print_stack.c \
 	utils/new_stack.c \
-	Analysis/desorder.c \
+	utils/set_rank.c \
+	Analysis/disorder.c \
 	parsing/split_args.c \
 	parsing/parse_args.c \
 	parsing/check_syntax.c \

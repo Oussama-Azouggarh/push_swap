@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   desorder.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 15:17:59 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 16:25:03 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 21:31:36 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ static  void    count_peers(t_node *compare, t_node *current, int *mistakes, int
     }
 }
 
-double  desorder(t_stack *s)
+double  disorder(t_stack *s)
 {
     t_node  *current;
     t_node  *compare;

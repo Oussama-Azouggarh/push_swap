@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:44:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 17:00:05 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 07:00:19 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,9 +25,10 @@
 //node
 typedef struct s_node
 {
-    int           value;
-    struct s_node         *prev;
-    struct s_node         *next;
+    int           		value;
+    int           		rank;
+	struct s_node       *prev;
+    struct s_node       *next;
 
 }t_node;
 
@@ -87,6 +88,9 @@ t_node      *lst_remove_front(t_stack *s);
 t_node      *lstnew(int value);
 int get_min_value(t_stack *a);
 t_stack    *new_stack(int a);
+int get_max_value(t_stack *a);
+int	ft_sqrt(int n);
+void set_rank(t_stack *s);
 ///////////////////////////////////////////////////////////////////////////
 
 ////////////////////////////ALGORITHMS///////////////////////////////////////
@@ -97,7 +101,7 @@ void selection_sort(t_stack *a);
 
 ////////////////////////////analysis///////////////////////////////////////
 
-double  desorder(t_stack *stack);
+double  disorder(t_stack *stack);
 
 ///////////////////////////////////////////////////////////////////////////
 

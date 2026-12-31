@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 16:59:58 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 21:31:36 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,8 +34,8 @@ int main(int argc, char **argv)
     printf("After parsing\n");
 	print_stack(a);
 	printf("\n\nstack size => %d\n", a->size);
-    /////////Desorder/////////////
-    printf("desorder => %f\n", desorder(a));
+    /////////disorder/////////////
+    printf("disorder => %f\n", disorder(a));
 
 ////test simple sort ////////////	
     printf("After Sorting\n");

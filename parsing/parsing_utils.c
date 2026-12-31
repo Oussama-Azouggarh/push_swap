@@ -6,11 +6,11 @@
 /*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 18:46:43 by oazougga          #+#    #+#             */
-/*   Updated: 2026/12/24 16:54:59 by oazougga         ###   ########.fr       */
+/*   Updated: 2026/12/30 23:43:00 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <push_swap.h>
+#include "../push_swap.h"
 
 /*------ft_atoi-----------*/
 int	ft_atoi(const char *nptr)
@@ -73,4 +73,22 @@ size_t	ft_strlen(const char *str)
 		i++;
 	}
 	return (i);
+}
+/*--------------sqrt-----------------*/
+int	ft_sqrt(int n)
+{
+	int i;
+
+	i = 1;
+	if (n == 0)
+	{
+		return (0);
+	}
+	while (i <= n/i)
+	{
+		if(i * i == n)
+			return(i);
+		i++;
+	}
+	return (i - 1);
 }

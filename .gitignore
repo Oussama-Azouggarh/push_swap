@@ -2,3 +2,5 @@
 simplealgo
 testttt
 a.out
+*.o
+sqrt

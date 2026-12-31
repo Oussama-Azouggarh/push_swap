@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   lst_new.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 06:46:59 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 15:43:32 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/31 07:02:19 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ t_node    *lstnew(int value)
     if (!node)
         return (NULL);
     node->value = value;
+	node->rank = -1;
     node->next = NULL;
     node->prev = NULL;
     return (node);
