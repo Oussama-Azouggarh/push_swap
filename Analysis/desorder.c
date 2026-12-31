@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/30 15:17:59 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 16:25:03 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 17:55:52 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,7 @@ double  desorder(t_stack *s)
         return (OFF);
     total_peers = 0;
     mistakes = 0;
-    i = s->size;
+    i = s->size - 1;
     current = s->top;
     compare = s->top->next;
     while (i)

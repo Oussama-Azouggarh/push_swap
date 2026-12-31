@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:44:23 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 17:00:05 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 18:23:29 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,8 @@
 //node
 typedef struct s_node
 {
-    int           value;
+    int                   value;
+    int                   index;
     struct s_node         *prev;
     struct s_node         *next;
 
@@ -98,6 +99,7 @@ void selection_sort(t_stack *a);
 ////////////////////////////analysis///////////////////////////////////////
 
 double  desorder(t_stack *stack);
+int is_sort(t_stack *s);
 
 ///////////////////////////////////////////////////////////////////////////
 

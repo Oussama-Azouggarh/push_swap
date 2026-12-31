@@ -6,7 +6,7 @@
 #    By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/27 17:08:58 by oazougga          #+#    #+#              #
-#    Updated: 2026/12/30 17:02:43 by nbiallac         ###   ########.fr        #
+#    Updated: 2026/12/30 18:23:55 by nbiallac         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -28,6 +28,7 @@ SRC = main.c \
 	utils/print_list.c \
 	utils/new_stack.c \
 	Analysis/desorder.c \
+	Analysis/is_sorted.c \
 	parsing/split_args.c \
 	parsing/parse_args.c \
 	parsing/check_syntax.c \

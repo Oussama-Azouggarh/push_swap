@@ -6,7 +6,7 @@
 /*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 05:19:51 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/30 16:59:58 by nbiallac         ###   ########.fr       */
+/*   Updated: 2026/12/30 19:19:46 by nbiallac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ int main(int argc, char **argv)
 	print_stack(a);
 	printf("\n\nstack size => %d\n", a->size);
     /////////Desorder/////////////
-    printf("desorder => %f\n", desorder(a));
+   
 
 ////test simple sort ////////////	
     printf("After Sorting\n");
@@ -45,6 +45,8 @@ int main(int argc, char **argv)
 	selection_sort(a);
     print_stack(a);
     printf("\n\nstack size => %d\n", a->size);
+    printf("\ndesorder => %f\n", desorder(a));
+
 
     free_stack(a);
 }
