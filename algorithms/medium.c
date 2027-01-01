@@ -12,12 +12,16 @@
 
 #include "../push_swap.h"
 
-static void get_max_postion_and_pushto_a(t_stack *a,t_stack *b, int min, int max)
+static void get_max_postion_and_pushto_a(t_stack *a,t_stack *b)
 {
 	int mid;
 	int pos;
+	int max;
 	t_node *current;
 	
+	if (!a || !a->top || !b || !b->top)
+		return ;
+	max = (b->size) - 1;
 	while (max >= 0)
 	{
 		pos = 0;
@@ -100,7 +104,7 @@ void chunk_sort(t_stack *a)
 		
 	}
 	print_stack(b);
-	get_max_postion_and_pushto_a(a, b, 0, (b->size) - 1);
+	get_max_postion_and_pushto_a(a, b);
 }
 
 // int main ()
