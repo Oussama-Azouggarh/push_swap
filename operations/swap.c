@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: nbiallac <nbiallac@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: oazougga <oazougga@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/23 03:53:52 by nbiallac          #+#    #+#             */
-/*   Updated: 2026/12/23 22:55:28 by nbiallac         ###   ########.fr       */
+/*   Updated: 2027/01/01 20:26:09 by oazougga         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,16 @@
 void    ft_swap(t_stack *s)
 {
     int tmp;
+    int rank;
 
     if (!s || !(s->top) || (s->size) < 2)
         return ;
     tmp = (s->top)->value;
+    rank = (s->top)->rank;
     (s->top)->value = (s->top)->next->value;
+    (s->top)->rank = (s->top)->next->rank;
     (s->top)->next->value = tmp;
+    (s->top)->next->rank = rank;
 }
 
 void    sa(t_stack *a)

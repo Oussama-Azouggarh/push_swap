@@ -1,0 +1,1150 @@
+disorder of a = 0.483030
+after ranking :
+value of node 42 : 42
+value of node 17 : 17
+value of node 89 : 89
+value of node 5 : 5
+value of node 73 : 73
+value of node 28 : 28
+value of node 94 : 94
+value of node 11 : 11
+value of node 61 : 61
+value of node 36 : 36
+value of node 82 : 82
+value of node 0 : 0
+value of node 54 : 54
+value of node 19 : 19
+value of node 68 : 68
+value of node 47 : 47
+value of node 91 : 91
+value of node 23 : 23
+value of node 77 : 77
+value of node 8 : 8
+value of node 59 : 59
+value of node 31 : 31
+value of node 85 : 85
+value of node 14 : 14
+value of node 66 : 66
+value of node 39 : 39
+value of node 97 : 97
+value of node 2 : 2
+value of node 51 : 51
+value of node 74 : 74
+value of node 26 : 26
+value of node 88 : 88
+value of node 12 : 12
+value of node 63 : 63
+value of node 44 : 44
+value of node 95 : 95
+value of node 6 : 6
+value of node 79 : 79
+value of node 33 : 33
+value of node 57 : 57
+value of node 21 : 21
+value of node 84 : 84
+value of node 16 : 16
+value of node 70 : 70
+value of node 49 : 49
+value of node 92 : 92
+value of node 3 : 3
+value of node 65 : 65
+value of node 38 : 38
+value of node 80 : 80
+value of node 10 : 10
+value of node 55 : 55
+value of node 29 : 29
+value of node 87 : 87
+value of node 18 : 18
+value of node 72 : 72
+value of node 41 : 41
+value of node 96 : 96
+value of node 7 : 7
+value of node 62 : 62
+value of node 35 : 35
+value of node 83 : 83
+value of node 13 : 13
+value of node 69 : 69
+value of node 46 : 46
+value of node 90 : 90
+value of node 4 : 4
+value of node 58 : 58
+value of node 25 : 25
+value of node 76 : 76
+value of node 15 : 15
+value of node 52 : 52
+value of node 32 : 32
+value of node 86 : 86
+value of node 9 : 9
+value of node 64 : 64
+value of node 43 : 43
+value of node 93 : 93
+value of node 1 : 1
+value of node 60 : 60
+value of node 27 : 27
+value of node 78 : 78
+value of node 20 : 20
+value of node 56 : 56
+value of node 37 : 37
+value of node 98 : 98
+value of node 22 : 22
+value of node 71 : 71
+value of node 48 : 48
+value of node 99 : 99
+value of node 24 : 24
+value of node 67 : 67
+value of node 30 : 30
+value of node 75 : 75
+value of node 45 : 45
+value of node 50 : 50
+value of node 34 : 34
+value of node 81 : 81
+value of node 40 : 40
+value of node 53 : 53
+size of a : 100
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+pb
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+ra
+pb
+ra
+pb
+ra
+pb
+pb
+ra
+pb
+ra
+pb
+ra
+ra
+ra
+pb
+pb
+ra
+pb
+ra
+pb
+ra
+pb
+ra
+pb
+pb
+pb
+pb
+pb
+pb
+pb
+pb
+pb
+pb
+pb
+rb
+rb
+rb
+rb
+pa
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+sb
+pa
+sb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+pa
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+pa
+rrb
+rrb
+rrb
+pa
+rrb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+pa
+pa
+sb
+pa
+rb
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+pa
+rrb
+rrb
+pa
+rrb
+rrb
+pa
+pa
+sb
+pa
+pa
+rrb
+pa
+rb
+rb
+rb
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+sb
+pa
+rrb
+pa
+rrb
+rrb
+pa
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+pa
+rb
+rb
+rb
+pa
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+sb
+pa
+sb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+pa
+sb
+pa
+rb
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+rrb
+pa
+pa
+rb
+rb
+rb
+pa
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+rb
+rb
+pa
+rrb
+rrb
+pa
+pa
+sb
+pa
+rb
+rb
+rb
+rb
+pa
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+rrb
+rrb
+pa
+rb
+rb
+pa
+rrb
+pa
+pa
+rrb
+pa
+pa
+rb
+rb
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+rrb
+pa
+rrb
+rrb
+rrb
+pa
+rb
+rb
+rb
+pa
+rrb
+rrb
+rrb
+pa
+sb
+pa
+sb
+pa
+pa
+sb
+pa
+rrb
+rrb
+rrb
+pa
+rrb
+rrb
+rrb
+rrb
+pa
+sb
+pa
+rrb
+rrb
+rrb
+pa
+sb
+pa
+sb
+pa
+sb
+pa
+pa
+pa
+value of node 95 : 95
+value of node 97 : 97
+value of node 91 : 91
+value of node 94 : 94
+value of node 99 : 99
+value of node 98 : 98
+value of node 93 : 93
+value of node 90 : 90
+value of node 96 : 96
+value of node 92 : 92
+value of node 84 : 84
+value of node 88 : 88
+value of node 85 : 85
+value of node 82 : 82
+value of node 89 : 89
+value of node 81 : 81
+value of node 86 : 86
+value of node 83 : 83
+value of node 87 : 87
+value of node 80 : 80
+value of node 70 : 70
+value of node 79 : 79
+value of node 74 : 74
+value of node 77 : 77
+value of node 73 : 73
+value of node 75 : 75
+value of node 71 : 71
+value of node 78 : 78
+value of node 76 : 76
+value of node 72 : 72
+value of node 65 : 65
+value of node 63 : 63
+value of node 66 : 66
+value of node 68 : 68
+value of node 61 : 61
+value of node 67 : 67
+value of node 60 : 60
+value of node 64 : 64
+value of node 69 : 69
+value of node 62 : 62
+value of node 55 : 55
+value of node 57 : 57
+value of node 51 : 51
+value of node 59 : 59
+value of node 54 : 54
+value of node 53 : 53
+value of node 50 : 50
+value of node 56 : 56
+value of node 52 : 52
+value of node 58 : 58
+value of node 41 : 41
+value of node 49 : 49
+value of node 44 : 44
+value of node 47 : 47
+value of node 42 : 42
+value of node 40 : 40
+value of node 45 : 45
+value of node 48 : 48
+value of node 43 : 43
+value of node 46 : 46
+value of node 35 : 35
+value of node 38 : 38
+value of node 33 : 33
+value of node 39 : 39
+value of node 31 : 31
+value of node 36 : 36
+value of node 34 : 34
+value of node 30 : 30
+value of node 37 : 37
+value of node 32 : 32
+value of node 25 : 25
+value of node 29 : 29
+value of node 21 : 21
+value of node 26 : 26
+value of node 23 : 23
+value of node 28 : 28
+value of node 24 : 24
+value of node 22 : 22
+value of node 20 : 20
+value of node 27 : 27
+value of node 15 : 15
+value of node 13 : 13
+value of node 18 : 18
+value of node 10 : 10
+value of node 16 : 16
+value of node 12 : 12
+value of node 14 : 14
+value of node 19 : 19
+value of node 11 : 11
+value of node 17 : 17
+value of node 1 : 1
+value of node 9 : 9
+value of node 4 : 4
+value of node 7 : 7
+value of node 3 : 3
+value of node 6 : 6
+value of node 2 : 2
+value of node 8 : 8
+value of node 0 : 0
+value of node 5 : 5
+value of node 0 : 0
+value of node 1 : 1
+value of node 2 : 2
+value of node 3 : 3
+value of node 4 : 4
+value of node 5 : 5
+value of node 6 : 6
+value of node 7 : 7
+value of node 8 : 8
+value of node 9 : 9
+value of node 10 : 10
+value of node 11 : 11
+value of node 12 : 12
+value of node 13 : 13
+value of node 14 : 14
+value of node 15 : 15
+value of node 16 : 16
+value of node 17 : 17
+value of node 18 : 18
+value of node 19 : 19
+value of node 20 : 20
+value of node 21 : 21
+value of node 22 : 22
+value of node 23 : 23
+value of node 24 : 24
+value of node 25 : 25
+value of node 26 : 26
+value of node 27 : 27
+value of node 28 : 28
+value of node 29 : 29
+value of node 30 : 30
+value of node 31 : 31
+value of node 32 : 32
+value of node 33 : 33
+value of node 34 : 34
+value of node 35 : 35
+value of node 36 : 36
+value of node 37 : 37
+value of node 38 : 38
+value of node 39 : 39
+value of node 40 : 40
+value of node 41 : 41
+value of node 42 : 42
+value of node 43 : 43
+value of node 44 : 44
+value of node 45 : 45
+value of node 46 : 46
+value of node 47 : 47
+value of node 48 : 48
+value of node 49 : 49
+value of node 50 : 50
+value of node 51 : 51
+value of node 52 : 52
+value of node 53 : 53
+value of node 54 : 54
+value of node 55 : 55
+value of node 56 : 56
+value of node 57 : 57
+value of node 58 : 58
+value of node 59 : 59
+value of node 60 : 60
+value of node 61 : 61
+value of node 62 : 62
+value of node 63 : 63
+value of node 64 : 64
+value of node 65 : 65
+value of node 66 : 66
+value of node 67 : 67
+value of node 68 : 68
+value of node 69 : 69
+value of node 70 : 70
+value of node 71 : 71
+value of node 72 : 72
+value of node 73 : 73
+value of node 74 : 74
+value of node 75 : 75
+value of node 76 : 76
+value of node 77 : 77
+value of node 78 : 78
+value of node 79 : 79
+value of node 80 : 80
+value of node 81 : 81
+value of node 82 : 82
+value of node 83 : 83
+value of node 84 : 84
+value of node 85 : 85
+value of node 86 : 86
+value of node 87 : 87
+value of node 88 : 88
+value of node 89 : 89
+value of node 90 : 90
+value of node 91 : 91
+value of node 92 : 92
+value of node 93 : 93
+value of node 94 : 94
+value of node 95 : 95
+value of node 96 : 96
+value of node 97 : 97
+value of node 98 : 98
+value of node 99 : 99
